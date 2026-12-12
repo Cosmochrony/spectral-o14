@@ -4,5 +4,5 @@
   "main_tex": "tex/SpectralO14.tex",
   "zenodo_id": 19226272,
   "doi": "10.5281/zenodo.19226272",
-  "notes": "Version 1.2.1. Bibliography only: prints the new title of O6 (Matrix-Level Dynamic Redundancy and a Conditional Upper Bound on the Cascade Exponent β) and, where cited, of O5 (Finite Character-Trace Saturation and the Limits of Vertex-Based Class-Function Cascades). No result is changed."
+  "notes": "Version 1.3. The framework is said to propose to relate particle-physics observables to projection, not to derive them; the Born-Infeld paper is no longer cited for that statement, and its current title is printed. No result is changed."
 }
